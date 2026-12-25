@@ -1,0 +1,10 @@
+{
+  "username": "B21000000",
+  "password": "your_password_here",
+  "isp": "",
+  "interval": 60,
+  "ethernet_interface": "以太网",
+  "portal_host": "p.njupt.edu.cn",
+  "eportal_port": 804,
+  "verify_ssl": false
+}
